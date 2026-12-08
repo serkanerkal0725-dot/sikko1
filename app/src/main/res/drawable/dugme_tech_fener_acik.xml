@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- dış parlama halkası (fener açıkken daha güçlü/sıcak) -->
+    <path
+        android:pathData="M96,50 L73,90 L27,90 L4,50 L27,10 L73,10 Z"
+        android:strokeColor="#AAFFF176"
+        android:strokeWidth="11"
+        android:fillColor="#00000000" />
+    <!-- ana gövde (altıgen panel, sıcak/parlak) -->
+    <path
+        android:pathData="M90,50 L69,85 L31,85 L10,50 L31,15 L69,15 Z"
+        android:fillColor="#332B00"
+        android:strokeColor="#FFF176"
+        android:strokeWidth="4" />
+    <path
+        android:pathData="M31,15 L69,15 L90,50"
+        android:strokeColor="#CCFFF9C4"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+</vector>

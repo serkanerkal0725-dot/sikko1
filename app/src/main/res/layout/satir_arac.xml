@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.RetroCut"
+    app:cardBackgroundColor="#CC242424"
+    app:strokeColor="#FFFFD400"
+    app:strokeWidth="3dp"
+    app:cardElevation="1dp"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/satir_model"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textStyle="bold"
+                android:textColor="#F4F6FB"
+                android:textSize="15sp" />
+            <TextView
+                android:id="@+id/satir_aktif_rozeti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓ AKTİF"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:background="#FFD400"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/satir_detay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#9FB3C8"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+            <Button
+                android:id="@+id/satir_aktif_yap"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Aktif Yap"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                android:background="@drawable/dugme_retro_mor"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="6dp" />
+            <Button
+                android:id="@+id/satir_sil"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sil"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                android:background="@drawable/dugme_retro_kirmizi"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

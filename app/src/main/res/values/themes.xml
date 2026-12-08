@@ -1,0 +1,31 @@
+<resources>
+    <!-- NOT: Bilerek "Light" (DayNight değil) kullanıyoruz. Telefon karanlık modundayken
+         DayNight teması birçok varsayılan yazı/liste rengini beyaza çeviriyordu, ama
+         uygulamadaki kartların zemini hep beyaz kalıyordu — bu da "beyaz zemin, beyaz
+         yazı" görünmezlik hatalarının asıl sebebiydi. Sabit açık tema kullanmak bunu
+         kökünden çözüyor. -->
+    <style name="Theme.ParkBul" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#0D0D0D</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#FFD400</item>
+        <item name="android:windowBackground">#1A1A1A</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="materialButtonStyle">@style/YumusakButon</item>
+        <item name="cardViewStyle">@style/YumusakKart</item>
+    </style>
+
+    <style name="YumusakButon" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">20dp</item>
+    </style>
+
+    <style name="YumusakKart" parent="CardView.Light">
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+
+    <!-- Retro/arcade görünümü: köşeler yuvarlak yerine çapraz kesik (pixel-art panel gibi). -->
+    <style name="ShapeAppearanceOverlay.RetroCut" parent="">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

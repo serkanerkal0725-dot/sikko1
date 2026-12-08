@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="78dp"
+    android:height="78dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- dış parlama halkası (tehlike/alarm hissi) -->
+    <path
+        android:pathData="M50,2 L98,50 L50,98 L2,50 Z"
+        android:strokeColor="#66FFD400"
+        android:strokeWidth="9"
+        android:fillColor="#00000000" />
+    <!-- ana gövde (baklava/elmas panel) -->
+    <path
+        android:pathData="M50,12 L88,50 L50,88 L12,50 Z"
+        android:fillColor="#1A1A1A"
+        android:strokeColor="#FFD400"
+        android:strokeWidth="4" />
+    <!-- iç vurgu çizgisi -->
+    <path
+        android:pathData="M12,50 L50,12 L88,50"
+        android:strokeColor="#99FFD400"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+</vector>
